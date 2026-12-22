@@ -49,7 +49,33 @@ The tuned Random Forest achieved:
 
 ## Application Screenshots
 
-Screenshots of the application are available in the `screenshots` folder.
+### Home Page
+
+![Home Page](Screenshots/Screenshot%202026-12-22%20201130.png)
+
+### Fraud Detection
+
+![Fraud Detection](Screenshots/Screenshot%202026-12-22%20201149%20-%20Copy.png)
+
+### Dashboard Overview
+
+![Dashboard Overview](Screenshots/Screenshot%202026-12-22%20201226.png)
+
+### Transaction Analytics
+
+![Transaction Analytics](Screenshots/Screenshot%202026-12-22%20201248%20-%20Copy.png)
+
+![Dashboard Screenshot](Screenshots/Screenshot%202026-12-22%20201304.png)
+
+![Analytics Screenshot](Screenshots/Screenshot%202026-12-22%20201318.png)
+
+![Fraud Analysis](Screenshots/Screenshot%202026-12-22%20201332.png)
+
+![Transaction Analysis](Screenshots/Screenshot%202026-12-22%20201348.png)
+
+![Transaction Explorer](Screenshots/Screenshot%202026-12-22%20201403.png)
+
+![Application Screenshot](Screenshots/Screenshot%202026-12-22%20201422.png)
 
 ## Project Structure
 
