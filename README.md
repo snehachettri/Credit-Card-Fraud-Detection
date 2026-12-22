@@ -47,6 +47,10 @@ The tuned Random Forest achieved:
 - Fraud distribution and transaction visualisations.
 - Download filtered transaction records as CSV.
 
+## Application Screenshots
+
+Screenshots of the application are available in the `screenshots` folder.
+
 ## Project Structure
 
 ```text
@@ -54,14 +58,12 @@ Credit_Card_Fraud_Detection/
 │
 ├── app/
 │   └── app.py
-├── dataset/
-│   └── creditcard.csv
 ├── models/
 │   ├── fraud_detection_model.pkl
 │   └── scaler.pkl
 ├── notebooks/
 ├── src/
-├── fraud_detection.db
+├── screenshots/
 ├── requirements.txt
 ├── .gitignore
 └── README.md
